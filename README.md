@@ -1,17 +1,6 @@
 A real-time chat app where messages are encrypted on the phone. Supabase only ever stores scrambled text, so even the server owner cannot read it.
 
-Setup
-Supabase
-Create a project at supabase.com.
-Open SQL Editor, paste everything from supabase/schema.sql, and run it.
-For easy testing, go to Authentication -> Providers -> Email and turn off "Confirm email".
-Go to Project Settings -> API and copy the Project URL and the anon key.
-Flutter
-Run flutter create e2ee_chat.
-Delete the new lib/ folder and the test/ folder.
-Copy this lib/ folder and pubspec.yaml into the new project (replace the existing ones).
-Open lib/main.dart and paste your URL and anon key.
-Run flutter pub get, then flutter run.
+
 Test
 Create two accounts (use two phones, or one phone and one emulator).
 Open each other's chat and send messages.
